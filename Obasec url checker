@@ -1,0 +1,17 @@
+function checkURL(url) {
+  if (url.includes("@")) {
+    return "⚠ Suspicious URL"
+  }
+
+  if (url.includes("bit.ly")) {
+    return "⚠ Shortened URL detected"
+  }
+
+  if (url.includes("login")) {
+    return "⚠ Login-themed URL"
+  }
+
+  return "✅ URL looks cleaner"
+}
+
+console.log(checkURL("http://fake-login-bit.ly"))
